@@ -1,0 +1,17 @@
+{
+ "made_at": "2026-12-04T22:03:40",
+ "files": {
+  "site/privacy.html": "4a01154b2ece34576bca0c6414b302ea0146b62bec4793efcfa05620778a829d",
+  "site/terms.html": "c4b2718ebbe6028c1dc5376c58c2949f16b4a0d9d61482a4285e6bfff109819a",
+  "data/inflight_state.json": "bf9d89961b7b465c4ca3cfa5bf28846dcdf62db1313b564943a34eb47024fdc0",
+  "data/name_fixes.json": "3499d2327f2b24a14c16c58844a9c5f2376beeefc60e9bce0ae09ef8a0e1e1aa",
+  "data/official_tags.json": "b1b89d640f79237b7187413e4cf00a37b1a74e8c56c2cc5ff8b9cca95b73fc10",
+  "data/skyshop_ke_cats.json": "6197a40cb6eaa37ec7bb5ae5a28719e35f9adf7603229139b6435d9ff5362d0f",
+  "data/skyshop_lcc_cats.json": "1d1a5a80dd01dc6bba77c95e586fe61f5760e1fe0f09f9930f9bf1df00e38b53",
+  "scripts/distillery_cards.json": "fc69ae710e30833a98ac7776aa7e75eec3f0dc8accb8ad43038d7324aaec97c9"
+ },
+ "tables": {
+  "stores": "ef4d889876452d60af68777d376b536e5d03cab2e18541e5084aa33b33526314",
+  "flavor_profile": "89647c0b63dec2be367f64b4bf09fbf10774ad4271a269dafaf157fd4f9cf8f3"
+ }
+}
