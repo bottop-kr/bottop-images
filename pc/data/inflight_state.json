@@ -1,0 +1,32 @@
+{
+ "thai": {
+  "last_try": "2026-12-01",
+  "last_check": "2026-12-01",
+  "pdf_url": "https://www.thaiairways.com/content/dam/thaiairways/pdf/in-flight-experience/Catalogue-oct26-jan27.pdf",
+  "period": "2026.10–2027.01",
+  "last_ok": "2026-12-01",
+  "count": 3,
+  "rate": 1324.25,
+  "issue": ""
+ },
+ "jeju": {
+  "last_try": "2026-12-01",
+  "last_check": "2026-12-01",
+  "pdf_url": "https://static.jejuair.net/cms/images/pdf/20261124132731071.pdf",
+  "period": "2026.12–2027.01",
+  "last_ok": "2026-12-01",
+  "count": 37,
+  "rate": 1330,
+  "issue": "41"
+ },
+ "ke": {
+  "last_ok": "2026-12-01",
+  "count": 92,
+  "requests": 197
+ },
+ "lcc": {
+  "last_ok": "2026-12-01",
+  "count": 44,
+  "requests": 90
+ }
+}
